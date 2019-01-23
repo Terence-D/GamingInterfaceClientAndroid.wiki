@@ -1,0 +1,33 @@
+# Gaming Interface Client (Android)
+## Video Guide
+[How to video](test3)
+## Installation
+* [Google Play Link](test)
+* [Amazon Store](test2)
+## Creating your Screen
+After opening the GIC App, tap on the Edit link to open the Editor.  By default you'll have a blueish background with some buttons at the bottom
+* Edit Mode (bottom left corner) - This toggles between modifying a Control/Button, and allowing you to drag and drop them.
+* Settings - allows you to change the background color
+* Save - tapping this will save your changes
+1.  Double tap on the screen to add a new Button.  
+1.  Adjust sizes - You'll see 3 reddish scroll bars.  The top most adjusts the width of the control, the side bar adjusts the height, and the bottom line adjusts the font size.
+1.  Edit Control - Tap on the control/button once to select, and again to open the Edit window.  From here you can adjust:
+*  Text to show on the button
+*  Key to send
+*  Modifiers (Alt, Ctrl, Shift)
+*  Font Color
+*  Button Primary Background color
+*  Button Secondary Background color
+1.  Save your options by clicking Save.
+1.  To remove a control, press Delete
+1.  Move the Control -  From the main Edit window, tap on Edit Mode to switch to Drag and Drop.  You can then move the control exactly where you want.  Tap Edit Mode again to return to edit mode.
+1.  Exiting the Screen - Tap on your device back button (you may need to swipe down from the top initially to make the buttons appear)
+
+## Connecting to the Server and Using GIC
+1.  First ensure the server is running - see the [GIC Server Help](https://github.com/Terence-D/GameInputCommandServer) for more details.
+1.  From the Main screen, you'll need to enter 3 pieces of information:
+*  Address:  This is the IP Address where the Server is running. See the [GIC Server Help](https://github.com/Terence-D/GameInputCommandServer) for more details.
+*  Port:  This is the port the server is running at.  The GIC Server has the same field, these numbers need to match!
+*  Password:  This is the password to prevent just anyone from connecting to the server.  The GIC Server has the same field, these numbers need to match!  The password needs to be at least 6 characters and although I secured it as best I could please do not use any important existing passwords here!
+
+Click Start to begin!
