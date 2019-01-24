@@ -2,7 +2,7 @@
 ## Video Guide
 [How to video](https://www.youtube.com/watch?v=BVYHBOEvunY&feature=youtu.be)
 ## Installation
-* [Google Play Link](test)
+* [Google Play Link](https://play.google.com/store/apps/details?id=ca.coffeeshopstudio.gaminginterfaceclient)
 * [Amazon Store](test2)
 ## Creating your Screen
 After opening the GIC App, tap on the Edit link to open the Editor.  By default you'll have a blueish background with some buttons at the bottom
