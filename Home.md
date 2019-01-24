@@ -1,6 +1,6 @@
 # Gaming Interface Client (Android)
 ## Video Guide
-[How to video](test3)
+[How to video](https://www.youtube.com/watch?v=BVYHBOEvunY&feature=youtu.be)
 ## Installation
 * [Google Play Link](test)
 * [Amazon Store](test2)
