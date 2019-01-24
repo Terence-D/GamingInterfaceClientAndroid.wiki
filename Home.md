@@ -24,7 +24,7 @@ After opening the GIC App, tap on the Edit link to open the Editor.  By default 
 1.  Exiting the Screen - Tap on your device back button (you may need to swipe down from the top initially to make the buttons appear)
 
 ## Connecting to the Server and Using GIC
-1.  First ensure the server is running - see the [GIC Server Help](https://github.com/Terence-D/GameInputCommandServer) for more details.
+1.  First ensure the server is running - see the [GIC Server Help](https://github.com/Terence-D/GameInputCommandServer/wiki) for more details.
 1.  From the Main screen, you'll need to enter 3 pieces of information:
 *  Address:  This is the IP Address where the Server is running. See the [GIC Server Help](https://github.com/Terence-D/GameInputCommandServer) for more details.
 *  Port:  This is the port the server is running at.  The GIC Server has the same field, these numbers need to match!
