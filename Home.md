@@ -4,7 +4,7 @@
 ## Installation
 * [Google Play Link](https://play.google.com/store/apps/details?id=ca.coffeeshopstudio.gaminginterfaceclient)
 * [Amazon Store](https://www.amazon.com/Coffee-Shop-Studio-Gaming-Interface/dp/B07N2LZ5D1/ref=sr_1_1?ie=UTF8&qid=1550719955&sr=8-1&keywords=gaming+interface+client)
-* [Direct Download](https://github.com/Terence-D/GamingInterfaceClientAndroid/releases/tag/2.0)
+* [Direct Download](https://github.com/Terence-D/GamingInterfaceClientAndroid/releases)
 ## Importing an existing screen
 I've included three sample screens that will work with Star Citizen for you to start with.  To Import a screen:
 1.  Download one of the 3 screens from here onto your device:
