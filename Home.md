@@ -3,13 +3,13 @@
 [How to video](https://www.youtube.com/watch?v=BVYHBOEvunY&feature=youtu.be)
 ## Installation
 * [Google Play Link](https://play.google.com/store/apps/details?id=ca.coffeeshopstudio.gaminginterfaceclient)
-* [Amazon Store](test2)
+* [Amazon Store](https://www.amazon.com/Coffee-Shop-Studio-Gaming-Interface/dp/B07N2LZ5D1/ref=sr_1_1?ie=UTF8&qid=1550719955&sr=8-1&keywords=gaming+interface+client)
 ## Creating your Screen
-After opening the GIC App, tap on the Edit link to open the Editor.  By default you'll have a blueish background with some buttons at the bottom
+After opening the GIC App, tap on the Screen Manager, then Edit to open the Editor.  By default you'll have a gray background with some buttons at the bottom
 * Edit Mode (bottom left corner) - This toggles between modifying a Control/Button, and allowing you to drag and drop them.
 * Settings - allows you to change the background color
 * Save - tapping this will save your changes
-1.  Double tap on the screen to add a new Button.  
+1.  Double tap on the screen to add a new Control.  
 1.  Adjust sizes - You'll see 3 reddish scroll bars.  The top most adjusts the width of the control, the side bar adjusts the height, and the bottom line adjusts the font size.
 1.  Edit Control - Tap on the control/button once to select, and again to open the Edit window.  From here you can adjust:
 *  Text to show on the button
@@ -18,6 +18,7 @@ After opening the GIC App, tap on the Edit link to open the Editor.  By default 
 *  Font Color
 *  Button Primary Background color
 *  Button Secondary Background color
+*  More depending on the control type
 1.  Save your options by clicking Save.
 1.  To remove a control, press Delete
 1.  Move the Control -  From the main Edit window, tap on Edit Mode to switch to Drag and Drop.  You can then move the control exactly where you want.  Tap Edit Mode again to return to edit mode.
