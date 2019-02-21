@@ -11,10 +11,10 @@ I've included three sample screens that will work with Star Citizen for you to s
 -  [10.5 Inch Tablet](https://github.com/Terence-D/GamingInterfaceClientAndroid/releases/download/2.0/GIC-10.5.Tablet.zip)
 -  [8 Inch Tablet](https://github.com/Terence-D/GamingInterfaceClientAndroid/releases/download/2.0/GIC-8.0.Tablet.zip)
 -  [5 Inch Phone](https://github.com/Terence-D/GamingInterfaceClientAndroid/releases/download/2.0/GIC-Phone.5.Inch.zip)
-1.  Open up GIC, tap on the Screen Manager button.
-1.  Tap Import.
-1.  Browse to where you saved it and tap.  The phone will be added to your list of screens.
-1.  Choose the screen on the Main screen of GIC, and Click Start!
+2.  Open up GIC, tap on the Screen Manager button.
+3.  Tap Import.
+4.  Browse to where you saved it and tap.  The phone will be added to your list of screens.
+5.  Choose the screen on the Main screen of GIC, and Click Start!
 ## Creating your Screen
 After opening the GIC App, tap on the Screen Manager, then Edit to open the Editor.  By default you'll have a gray background with some buttons at the bottom
 * Edit Mode (bottom left corner) - This toggles between modifying a Control/Button, and allowing you to drag and drop them.
