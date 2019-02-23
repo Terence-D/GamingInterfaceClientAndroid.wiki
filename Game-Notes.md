@@ -1,3 +1,6 @@
+# Elite Dangerous
+Target name for Server:  **Elite - Dangerous (CLIENT)**
+
 # Star Citizen
 Target name for Server:  **Star Citizen**
 ## Sample Screens
