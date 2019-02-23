@@ -1,6 +1,9 @@
 # Star Citizen
 Target name for Server:  **Star Citizen**
 ## Sample Screens
+-  [10.5 Inch Tablet](https://github.com/Terence-D/GamingInterfaceClientAndroid/releases/download/2.0/GIC-10.5.Tablet.zip)
+-  [8 Inch Tablet](https://github.com/Terence-D/GamingInterfaceClientAndroid/releases/download/2.0/GIC-8.0.Tablet.zip)
+-  [5 Inch Phone](https://github.com/Terence-D/GamingInterfaceClientAndroid/releases/download/2.0/GIC-Phone.5.Inch.zip)
 ## Notes
 ### Specific Command Recommendations
 * **QT / Landing Gear** - make 2 controls for each, one Switch, one Button
