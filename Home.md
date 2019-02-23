@@ -41,3 +41,10 @@ After opening the GIC App, tap on the Screen Manager, then Edit to open the Edit
 *  Password:  This is the password to prevent just anyone from connecting to the server.  The GIC Server has the same field, these numbers need to match!  The password needs to be at least 6 characters and although I secured it as best I could please do not use any important existing passwords here!
 
 Click Start to begin!
+
+## Control Notes
+### Switch vs Button
+"Switches" work by sending both a Key Press and then a Key Unpress command 5ms later.  "Buttons" work by sending a Key press on when you press it, and a Key unpress on button up.  Because of lag between the tablet command and the server processing it (and issues with Ctrl/Alt/Shift - see below) this results in issues with games like Star Citizen that uses the same key as a toggle and a long press type command.  Also, before I did this, the server would crash pretty regularly.  
+
+### Left Right Ctrl/Alt/Shift
+Originally I had separate commands for Left and Right modifier keys (ctrl/alt/shift).  However using these keys I found with the 3rd party keyboard library I'm using it would send the Press Down command, but not Press Up.  So for example if I had a button to get out of the Pilot Seat (Alt-F) it would work, but my computer acted like Alt was still pressed afterwards.  So pressing Tab would exit the game, etc etc.  The only fix, for now, is to only treat them as the same key :(
