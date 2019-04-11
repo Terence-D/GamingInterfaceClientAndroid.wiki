@@ -6,6 +6,7 @@
 * [Google Play Link](https://play.google.com/store/apps/details?id=ca.coffeeshopstudio.gaminginterfaceclient)
 * [Amazon Store](https://www.amazon.com/Coffee-Shop-Studio-Gaming-Interface/dp/B07N2LZ5D1/ref=sr_1_1?ie=UTF8&qid=1550719955&sr=8-1&keywords=gaming+interface+client)
 * [Direct Download](https://github.com/Terence-D/GamingInterfaceClientAndroid/releases)
+* Also requires a Server Component more info on it's [GitHub Page](https://github.com/Terence-D/GameInputCommandServer/wiki) 
 ## Importing an existing screen
 I've included three sample screens that will work with [Star Citizen](https://github.com/Terence-D/GamingInterfaceClientAndroid/wiki/Game-Notes) for you to start with.  To Import a screen:
 1.  Download the screen onto your device:
