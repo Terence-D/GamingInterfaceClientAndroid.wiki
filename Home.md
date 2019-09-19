@@ -2,7 +2,19 @@
 
 [Become a Patron!](https://www.patreon.com/bePatron?u=24313391)
 
-# Gaming Interface Client (Android)
+# Gaming Interface Client (Android.. and more?)
+
+Gaming Interface Client (GIC) allows you to create a customized touchscreen controller for a game or application on your Windows PC.  For example if you play a space simulator, you can add custom buttons for Comms, Warp Drive, Power control, etc and have it accessible at your fingertips without remembering complex keystrokes.  GIC is part of a two app system that allows the use of a remote device (Tablet or Phone) to provide input into a PC game or application. The second part, GIC Server, is available here - https://github.com/Terence-D/GameInputCommandServer 
+
+## Features
+* Open Source and Free!
+* Completely customizable - build the layout YOU want
+* Contains some sample screens, and allows you to share / use other screens from other users
+* Supports multiple devices connecting to the server. Use one Tablet for your ship Systems, another for Comms
+* Runs on Phones or Tablets*
+* Supports practically any game or app
+* More features to be worked on!
+
 ## Video Guide
 
 [How to video](https://youtu.be/LbHx9TpQmww)
@@ -11,6 +23,7 @@
 * [Amazon Store](https://www.amazon.com/Coffee-Shop-Studio-Gaming-Interface/dp/B07N2LZ5D1/ref=sr_1_1?ie=UTF8&qid=1550719955&sr=8-1&keywords=gaming+interface+client)
 * [Direct Download](https://github.com/Terence-D/GamingInterfaceClientAndroid/releases)
 * Also requires a Server Component more info on it's [GitHub Page](https://github.com/Terence-D/GameInputCommandServer/wiki) 
+
 ## Importing an existing screen
 I've included three sample screens that will work with [Star Citizen](https://github.com/Terence-D/GamingInterfaceClientAndroid/wiki/Game-Notes) for you to start with.  To Import a screen:
 1.  Download the screen onto your device:
@@ -48,6 +61,10 @@ After opening the GIC App, tap on the Screen Manager, then Edit to open the Edit
 Click Start to begin!
 
 ## Control Notes
+
+### Quick Mode Buttons
+In some cases, the app or game may have trouble recognizing the button press.  Change it to Quick mode to fix this.  Quick Mode works by sending the key press and key unpress commands automatically, so in this mode you won't be able to "hold down" the button.
+
 ### Switch vs Button
 "Switches" work by sending both a Key Press and then a Key Unpress command 5ms later.  "Buttons" work by sending a Key press on when you press it, and a Key unpress on button up.  Because of lag between the tablet command and the server processing it (and issues with Ctrl/Alt/Shift - see below) this results in issues with games like Star Citizen that uses the same key as a toggle and a long press type command.  Also, before I did this, the server would crash pretty regularly.  
 
