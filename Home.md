@@ -15,6 +15,24 @@ Gaming Interface Client (GIC) allows you to create a customized touchscreen cont
 * Supports practically any game or app
 * More features to be worked on!
 
+## FAQ
+**If it's free, why are there in app purchases for Google Play?**
+
+Answer:  This is to allow easier donations, there are NO features locked behind this.  Other than supporting me, purchasing will add a small Star or Coffee cup icon to the main screen as a flair - no features are hidden behind a pay wall, nor will there be for Android.  The same code on the store is in this repository.  
+
+**What about iOS, Windows, etc..** 
+
+Work has started to rewrite the application in Flutter.  Once finished, it will work on iOS, and possibly even Windows, Linux, Mac, etc..  The nice thing about Flutter is I can do it in stages, the current code is a mix of Flutter and Native code, so I don't have to rewrite it all at once.
+
+**Why does the screen have such ugly default button images etc?**
+
+I suck at art :(  If someone wants to donate something better (and has full rights to do so) please contact me.
+
+**Can you implement feature XYZ?**
+
+I can try, send me an email.  Even better would be adding to the Issue tracker at the top of this page.
+
+
 ## Video Guide
 
 [How to video](https://youtu.be/LbHx9TpQmww)
