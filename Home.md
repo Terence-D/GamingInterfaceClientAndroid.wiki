@@ -20,9 +20,13 @@ Gaming Interface Client (GIC) allows you to create a customized touchscreen cont
 
 Answer:  This is to allow easier donations, there are NO features locked behind this.  Other than supporting me, purchasing will add a small Star or Coffee cup icon to the main screen as a flair - no features are hidden behind a pay wall, nor will there be for Android.  The same code on the store is in this repository.  
 
+**Where does my donations go?**
+
+With my recent work to rewrite the app in Flutter, I hope to release on iOS semi-soonish.  However, to do so there's significant costs involved in that.  Donations would help make that more obtainable.  There's a yearly fee, plus a Mac (can't develop on Linux or Windows) and iPad to test the app on.  As you can imagine, these costs are not insignificant.  I'm not relying on donations to cover 100% (as nice as that would be!) of these costs, but every bit will help!  
+
 **What about iOS, Windows, etc..** 
 
-Work has started to rewrite the application in Flutter.  Once finished, it will work on iOS, and possibly even Windows, Linux, Mac, etc..  The nice thing about Flutter is I can do it in stages, the current code is a mix of Flutter and Native code, so I don't have to rewrite it all at once.
+Work has started to rewrite the application in Flutter.  Once finished, it will work on iOS, and possibly even Windows, Linux, Mac, etc..  The nice thing about Flutter is I can do it in stages, the current code is a mix of Flutter and Native code, so I don't have to rewrite it all at once.  However, iOS has additional problems I haven't quite sorted how to fix yet... It's $99 USD per year to release, plus I don't own a Mac, or an iPad or iPhone.  Donations (Above) would go to help solve these problems!
 
 **Why does the screen have such ugly default button images etc?**
 
