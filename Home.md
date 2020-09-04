@@ -1,6 +1,3 @@
-[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/V7V113NDC)
-
-[Become a Patron!](https://www.patreon.com/bePatron?u=24313391)
 
 # Gaming Interface Client (Android.. and more?)
 
