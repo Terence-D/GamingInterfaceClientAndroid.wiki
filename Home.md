@@ -36,7 +36,7 @@ I can try, send me an email.  Even better would be adding to the Issue tracker a
 
 ## Video Guide
 
-[How to video](https://youtu.be/LbHx9TpQmww)
+[How to video](https://www.youtube.com/watch?v=--R-GX8a5Yo)
 ## Installation
 * [Google Play Link](https://play.google.com/store/apps/details?id=ca.coffeeshopstudio.gaminginterfaceclient)
 * [Amazon Store](https://www.amazon.com/Coffee-Shop-Studio-Gaming-Interface/dp/B07N2LZ5D1/ref=sr_1_1?ie=UTF8&qid=1550719955&sr=8-1&keywords=gaming+interface+client)
